@@ -89,12 +89,12 @@ window.MIU_I18N = {
    "it": "Scopri come funziona"
   },
   "hero.cta2": {
-   "es": "Versión Android",
-   "en": "Android version",
-   "fr": "Version Android",
-   "pt": "Versão Android",
-   "de": "Android-Version",
-   "it": "Versione Android"
+   "es": "Descargar",
+   "en": "Download",
+   "fr": "Télécharger",
+   "pt": "Baixar",
+   "de": "Herunterladen",
+   "it": "Scarica"
   },
   "modes.title": {
    "es": "Tres modos, una tecla cada uno",
@@ -664,22 +664,6 @@ window.MIU_I18N = {
    "de": "Windows-Desktop-App mit Qt und Android-App in Java.",
    "it": "App desktop per Windows in Qt e app Android scritta in Java."
   },
-  "soon.title": {
-   "es": "Próximamente para Windows y Android",
-   "en": "Coming soon for Windows and Android",
-   "fr": "Bientôt disponible sur Windows et Android",
-   "pt": "Em breve para Windows e Android",
-   "de": "Bald für Windows und Android",
-   "it": "Presto disponibile per Windows e Android"
-  },
-  "soon.desc": {
-   "es": "Miu está terminando los últimos detalles. Cuando esté listo, vas a poder descargarlo desde aquí.",
-   "en": "Miu is putting on the finishing touches. When it's ready, you'll be able to download it right here.",
-   "fr": "Miu peaufine les derniers détails. Dès qu'il sera prêt, vous pourrez le télécharger ici.",
-   "pt": "O Miu está finalizando os últimos detalhes. Quando estiver pronto, você vai poder baixá-lo aqui.",
-   "de": "Miu arbeitet an den letzten Details. Sobald es fertig ist, kannst du es hier herunterladen.",
-   "it": "Miu sta rifinendo gli ultimi dettagli. Quando sarà pronto, potrai scaricarlo da qui."
-  },
   "footer.project": {
    "es": "Proyecto de Título · Ingeniería en Informática · INACAP",
    "en": "Capstone project · Computer Engineering · INACAP",
@@ -831,6 +815,126 @@ window.MIU_I18N = {
    "pt": "No modo <strong>Sem alterações</strong>, o MiuVoice não mexe no volume dos outros apps: a voz traduzida toca junto com o áudio original.",
    "de": "Im Modus <strong>Unverändert</strong> lässt MiuVoice die Lautstärke anderer Apps in Ruhe: Die übersetzte Stimme läuft zusammen mit dem Originalton.",
    "it": "In modalità <strong>Invariato</strong>, MiuVoice non tocca il volume delle altre app: la voce tradotta suona insieme all'audio originale."
+  },
+  "nav.download": {
+   "es": "Descargar",
+   "en": "Download",
+   "fr": "Télécharger",
+   "pt": "Baixar",
+   "de": "Download",
+   "it": "Scarica"
+  },
+  "dl.eyebrow": {
+   "es": "Descargar",
+   "en": "Download",
+   "fr": "Téléchargement",
+   "pt": "Download",
+   "de": "Download",
+   "it": "Download"
+  },
+  "dl.title": {
+   "es": "Llévate a Miu contigo",
+   "en": "Take Miu with you",
+   "fr": "Emmenez Miu avec vous",
+   "pt": "Leve o Miu com você",
+   "de": "Nimm Miu mit",
+   "it": "Porta Miu con te"
+  },
+  "dl.sub": {
+   "es": "Elige tu plataforma y empieza a traducir en segundos.",
+   "en": "Pick your platform and start translating in seconds.",
+   "fr": "Choisissez votre plateforme et commencez à traduire en quelques secondes.",
+   "pt": "Escolha sua plataforma e comece a traduzir em segundos.",
+   "de": "Wähle deine Plattform und übersetze in Sekunden.",
+   "it": "Scegli la tua piattaforma e inizia a tradurre in pochi secondi."
+  },
+  "dl.win.title": {
+   "es": "MiuVoice para Windows",
+   "en": "MiuVoice for Windows",
+   "fr": "MiuVoice pour Windows",
+   "pt": "MiuVoice para Windows",
+   "de": "MiuVoice für Windows",
+   "it": "MiuVoice per Windows"
+  },
+  "dl.win.desc": {
+   "es": "Instalador para PC con los tres modos: Pantalla, Audio del PC y Conversación.",
+   "en": "PC installer with all three modes: Screen, PC audio and Conversation.",
+   "fr": "Programme d'installation pour PC avec les trois modes : Écran, Audio du PC et Conversation.",
+   "pt": "Instalador para PC com os três modos: Tela, Áudio do PC e Conversa.",
+   "de": "PC-Installer mit allen drei Modi: Bildschirm, PC-Audio und Gespräch.",
+   "it": "Programma di installazione per PC con le tre modalità: Schermo, Audio del PC e Conversazione."
+  },
+  "dl.win.meta": {
+   "es": "Atajos globales",
+   "en": "Global shortcuts",
+   "fr": "Raccourcis globaux",
+   "pt": "Atalhos globais",
+   "de": "Globale Tastenkürzel",
+   "it": "Scorciatoie globali"
+  },
+  "dl.win.btn": {
+   "es": "Descargar para Windows",
+   "en": "Download for Windows",
+   "fr": "Télécharger pour Windows",
+   "pt": "Baixar para Windows",
+   "de": "Für Windows herunterladen",
+   "it": "Scarica per Windows"
+  },
+  "dl.and.title": {
+   "es": "MiuVoice para Android",
+   "en": "MiuVoice for Android",
+   "fr": "MiuVoice pour Android",
+   "pt": "MiuVoice para Android",
+   "de": "MiuVoice für Android",
+   "it": "MiuVoice per Android"
+  },
+  "dl.and.desc": {
+   "es": "La app con burbuja flotante, para usar MiuVoice sobre cualquier app.",
+   "en": "The app with a floating bubble, to use MiuVoice on top of any app.",
+   "fr": "L'application avec bulle flottante, pour utiliser MiuVoice par-dessus n'importe quelle app.",
+   "pt": "O app com bolha flutuante, para usar o MiuVoice sobre qualquer app.",
+   "de": "Die App mit schwebender Blase, um MiuVoice über jeder App zu nutzen.",
+   "it": "L'app con bolla fluttuante, per usare MiuVoice sopra qualsiasi app."
+  },
+  "dl.and.meta": {
+   "es": "APK · Android 8.0 o superior",
+   "en": "APK · Android 8.0 or later",
+   "fr": "APK · Android 8.0 ou ultérieur",
+   "pt": "APK · Android 8.0 ou superior",
+   "de": "APK · Android 8.0 oder höher",
+   "it": "APK · Android 8.0 o superiore"
+  },
+  "dl.and.btn": {
+   "es": "Descargar APK",
+   "en": "Download APK",
+   "fr": "Télécharger l'APK",
+   "pt": "Baixar APK",
+   "de": "APK herunterladen",
+   "it": "Scarica APK"
+  },
+  "dl.and.note": {
+   "es": "Al instalar, Android te pedirá permitir apps de origen desconocido.",
+   "en": "When installing, Android will ask you to allow apps from unknown sources.",
+   "fr": "Lors de l'installation, Android vous demandera d'autoriser les apps de sources inconnues.",
+   "pt": "Ao instalar, o Android vai pedir para permitir apps de fontes desconhecidas.",
+   "de": "Bei der Installation fragt Android, ob Apps aus unbekannten Quellen erlaubt werden sollen.",
+   "it": "Durante l'installazione, Android ti chiederà di consentire app da origini sconosciute."
+  },
+  "dl.placeholder": {
+   "es": "Archivo de prueba",
+   "en": "Test file",
+   "fr": "Fichier de test",
+   "pt": "Arquivo de teste",
+   "de": "Testdatei",
+   "it": "File di prova"
+  },
+  "dl.toast": {
+   "es": "¡Descarga iniciada! Miu está empacando tus archivos 🐾",
+   "en": "Download started! Miu is packing your files 🐾",
+   "fr": "Téléchargement lancé ! Miu prépare vos fichiers 🐾",
+   "pt": "Download iniciado! O Miu está empacotando seus arquivos 🐾",
+   "de": "Download gestartet! Miu packt deine Dateien 🐾",
+   "it": "Download avviato! Miu sta impacchettando i tuoi file 🐾"
   }
  },
  "f7": {

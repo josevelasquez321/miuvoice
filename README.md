@@ -9,3 +9,12 @@ Sitio estático de MiuVoice, traducción de voz y pantalla en tiempo real.
 - `assets/miu`: poses de Miu renderizadas desde los SVG de la app.
 
 Se publica con GitHub Pages desde la rama `main` (carpeta raíz).
+
+## Descargas
+
+Los botones de descarga apuntan por ahora a archivos de prueba en `downloads/`:
+
+- `MiuVoice-Windows-placeholder.gif` → reemplazar por el instalador de Windows.
+- `MiuVoice-Android-placeholder.gif` → reemplazar por el APK.
+
+Al tener los archivos reales, súbelos a `downloads/` (o a GitHub Releases si pesan más de 100 MB), cambia el `href` y el `download` de cada `.dl__btn` en `index.html`, y borra los dos `<span class="dl__badge">`.

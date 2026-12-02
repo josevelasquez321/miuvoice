@@ -88,6 +88,14 @@
         tono(660, 0.12, { tipo: "sine", vol: 0.1 });
         tono(990, 0.16, { tipo: "sine", vol: 0.1, delay: 0.09 });
       },
+      descarga: function () {
+        tono(1046, 0.08, { tipo: "square", vol: 0.035 });
+        tono(880, 0.4, { hasta: 220, tipo: "triangle", vol: 0.1, delay: 0.05 });
+        [659, 784, 1047, 1319].forEach(function (f, i) {
+          tono(f, 0.22, { tipo: "triangle", vol: 0.09, delay: 0.9 + i * 0.08 });
+        });
+        tono(1568, 0.5, { tipo: "sine", vol: 0.05, delay: 1.25 });
+      },
       subida: function () { tono(400, 0.3, { hasta: 1200, tipo: "sine", vol: 0.08 }); }
     };
   })();
@@ -235,7 +243,7 @@
 
   aplicarIdioma();
 
-  document.querySelectorAll(".btn, .nav__links a, .chip, .feature-list li, .tech__card, .brand").forEach(function (el) {
+  document.querySelectorAll(".dl__btn, .btn, .nav__links a, .chip, .feature-list li, .tech__card, .brand").forEach(function (el) {
     el.addEventListener("mouseenter", Sonido.tick);
   });
   document.querySelectorAll(".btn, .nav__links a, .brand").forEach(function (el) {
@@ -308,6 +316,72 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
   arriba.addEventListener("click", Sonido.subida);
+
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function avisar(texto) {
+    toast.querySelector("span").textContent = texto;
+    toast.classList.add("is-shown");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("is-shown"); }, 3400);
+  }
+
+  function huellas(x, y) {
+    if (reduce) return;
+    for (var k = 0; k < 6; k++) {
+      (function (k) {
+        setTimeout(function () {
+          var p = document.createElement("span");
+          p.className = "paw";
+          p.textContent = "🐾";
+          p.style.left = (x - 11 + (k % 2 ? 18 : -18)) + "px";
+          p.style.top = (y - 10) + "px";
+          document.body.appendChild(p);
+          var anim = p.animate([
+            { transform: "translateY(0) rotate(" + (k % 2 ? 15 : -15) + "deg) scale(.6)", opacity: 0 },
+            { opacity: 1, offset: .2 },
+            { transform: "translateY(-" + (70 + k * 22) + "px) rotate(" + (k % 2 ? 25 : -25) + "deg) scale(1)", opacity: 0 }
+          ], { duration: 1100, easing: "ease-out" });
+          anim.onfinish = function () { p.remove(); };
+        }, k * 110);
+      })(k);
+    }
+  }
+
+  ["hablando", "feliz"].forEach(function (n) { new Image().src = "assets/miu/" + n + ".webp"; });
+
+  document.querySelectorAll(".dl__btn").forEach(function (btn) {
+    var card = btn.closest(".dl__card");
+    var miu = card.querySelector(".dl__miu");
+    var reposo = miu.getAttribute("src");
+    var ocupado = false;
+    btn.addEventListener("click", function () {
+      Sonido.descarga();
+      if (ocupado) return;
+      ocupado = true;
+      btn.classList.remove("is-loading");
+      void btn.offsetWidth;
+      btn.classList.add("is-loading");
+      var r = btn.getBoundingClientRect();
+      huellas(r.left + r.width / 2, r.top);
+      miu.src = "assets/miu/hablando.webp";
+      setTimeout(function () {
+        miu.src = "assets/miu/feliz.webp";
+        miu.classList.remove("is-boing");
+        void miu.offsetWidth;
+        miu.classList.add("is-boing");
+        var r2 = btn.getBoundingClientRect();
+        confeti(r2.left + r2.width / 2, r2.top + r2.height / 2);
+        avisar(t("dl.toast"));
+      }, 950);
+      setTimeout(function () {
+        btn.classList.remove("is-loading");
+        miu.classList.remove("is-boing");
+        miu.src = reposo;
+        ocupado = false;
+      }, 3400);
+    });
+  });
 
   var items = document.querySelectorAll(".reveal");
   if (reduce || !("IntersectionObserver" in window)) {
