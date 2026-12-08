@@ -457,12 +457,12 @@ window.MIU_I18N = {
    "it": "Scegli la tua per ogni lato dello schermo, oppure lasciale su «Casuale» per estrarle a sorte a ogni conversazione."
   },
   "android.tag": {
-   "es": "Android · versión 1.0",
-   "en": "Android · version 1.0",
-   "fr": "Android · version 1.0",
-   "pt": "Android · versão 1.0",
-   "de": "Android · Version 1.0",
-   "it": "Android · versione 1.0"
+   "es": "Android · versión 1.5",
+   "en": "Android · version 1.5",
+   "fr": "Android · version 1.5",
+   "pt": "Android · versão 1.5",
+   "de": "Android · Version 1.5",
+   "it": "Android · versione 1.5"
   },
   "android.title": {
    "es": "MiuVoice también en tu teléfono",
