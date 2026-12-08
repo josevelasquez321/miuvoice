@@ -13,6 +13,6 @@ Se publica con GitHub Pages desde la rama `main` (carpeta raíz).
 ## Descargas
 
 - Android: `downloads/MiuVoice-release.apk` (ya publicado).
-- Windows: `MiuVoice-Setup-release.exe` en GitHub Releases (pesa más de 100 MB); el botón usa `releases/latest/download/`, así que una nueva release con el mismo nombre de archivo lo actualiza sola.
+- Windows: `MiuVoice-Setup-1.5.0.exe` en la release `1.5.0` de GitHub Releases (pesa más de 100 MB). Con una nueva release, actualiza el `href` del botón de Windows en `index.html`.
 
 Al tener los archivos reales, súbelos a `downloads/` (o a GitHub Releases si pesan más de 100 MB), cambia el `href` y el `download` de cada `.dl__btn` en `index.html`, y borra los dos `<span class="dl__badge">`.
